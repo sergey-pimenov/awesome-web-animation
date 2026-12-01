@@ -53,6 +53,7 @@ This list contains the most useful tools and data for creating web animations.
 - [ES6-tween](https://github.com/tweenjs/es6-tween) - ES6 version of tween.js.
 - [Weeee.js](https://github.com/sfi0zy/weeee) - Tiny Javascript tweening engine.
 - [Theatre.js](https://github.com/theatre-js/theatre) - Motion design editor for the web.
+- [ExodeUI](https://github.com/exodeUI/exodeui) - Physics-driven UI animation engine, 220+ interactive cursor-tracking mascots, and state-driven animated icons for React, Vue, Svelte, Angular, Solid, and Vanilla JS.
 - [Popmotion](https://github.com/Popmotion/popmotion) - Simple animation libraries for delightful user interfaces.
 - [AutoAnimate](https://github.com/formkit/auto-animate) - Zero-config, drop-in animation utility for smooth DOM transitions.
 - [KUTE.js](https://github.com/thednp/kute.js) - JavaScript animation engine for modern browsers.
