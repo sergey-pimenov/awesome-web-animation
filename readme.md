@@ -71,6 +71,7 @@ This list contains the most useful tools and data for creating web animations.
 - [CSShake](https://github.com/elrumordelaluz/csshake) - CSS classes to shake your DOM.
 - [Whirl](https://github.com/jh3y/whirl) - CSS loading animations with minimal effort.
 - [CSS Doodle](https://github.com/css-doodle/css-doodle) - A web component for drawing patterns with CSS.
+- [Tahrikit](https://github.com/shadyali-eg/tahrikit) - 2000+ copy-paste motion graphics as standalone HTML/CSS/JS files, free for commercial use.
 
 ## Canvas
 
@@ -226,4 +227,3 @@ Foundation HTML5 Animation with JavaScript covers everything that you need to kn
     <img src="https://api.netlify.com/api/v1/badges/692bdbac-34dc-4783-8a4e-e4a586fee7b6/deploy-status" alt="Netlify deploy status">
   </a>
 </p>
-
