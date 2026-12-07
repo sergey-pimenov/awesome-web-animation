@@ -118,6 +118,7 @@ This list contains the most useful tools and data for creating web animations.
 - [TypeIt](https://github.com/alexmacarthur/typeit) - The most versatile JavaScript typewriter effect library.
 - [TypewriterJS](https://github.com/tameemsafi/typewriterjs) - Native JavaScript plugin for typewriter text effects.
 - [NumberFlow](https://github.com/barvian/number-flow) - Animated number component for React, Vue, Svelte, and vanilla JS.
+- [no-rewrap](https://github.com/usmankhairdin/no-rewrap) - Animate a heading's variable-font width and weight without its line breaks changing mid-animation.
 
 ## React
 
