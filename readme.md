@@ -91,6 +91,7 @@ This list contains the most useful tools and data for creating web animations.
 - [Vanta.js](https://github.com/tengbao/vanta) - Animated 3D backgrounds for your website.
 - [Three.js](https://github.com/mrdoob/three.js) - JavaScript 3D library.
 - [Matter.js](https://github.com/liabru/matter-js) - A 2D rigid body physics engine for the web.
+- [headbop-engine](https://github.com/hyai-dev/headbop-engine) - Zero-dependency HTML5 Canvas 2D micro-engine for BPM-synced headbop animations, 16-beat camera loops, and `#00FF00` green screen overlays.
 
 ## Animate on scroll
 
