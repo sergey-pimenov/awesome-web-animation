@@ -230,6 +230,7 @@ canvas:
         fileName: vanta.net.min.js
   - repo: mrdoob/three.js
   - repo: liabru/matter-js
+  - repo: ParthJadhav/RageLayer
 scroll:
   - repo: michalsnik/aos
     bundleData:
