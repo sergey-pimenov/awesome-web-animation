@@ -91,6 +91,7 @@ This list contains the most useful tools and data for creating web animations.
 - [Vanta.js](https://github.com/tengbao/vanta) - Animated 3D backgrounds for your website.
 - [Three.js](https://github.com/mrdoob/three.js) - JavaScript 3D library.
 - [Matter.js](https://github.com/liabru/matter-js) - A 2D rigid body physics engine for the web.
+- [RageLayer](https://github.com/ParthJadhav/RageLayer) - Animate a web page breaking into falling pieces on a canvas overlay, then restore it.
 
 ## Animate on scroll
 
