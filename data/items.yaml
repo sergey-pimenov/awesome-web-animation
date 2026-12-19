@@ -344,3 +344,4 @@ react:
       jsdelivr:
         libName: react-transition-group
         fileName: react-transition-group.min.js
+  - repo: magicuidesign/magicui
