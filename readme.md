@@ -131,6 +131,7 @@ This list contains the most useful tools and data for creating web animations.
 - [Remotion](https://github.com/remotion-dev/remotion) - Create videos programmatically with React.
 - [React Three Fiber](https://github.com/pmndrs/react-three-fiber) - A React renderer for Three.js.
 - [React Transition Group](https://github.com/reactjs/react-transition-group) - Perform animations when a React component enters or leaves the DOM.
+- [ReactHive](https://github.com/reacthivedev/reacthive) - Open source motion components for React and Next.js: WebGL backgrounds, scroll scenes, draggable galleries, sliders, cursor and text effects.
 
 ## GUI tools
 
