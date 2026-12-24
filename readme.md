@@ -71,6 +71,7 @@ This list contains the most useful tools and data for creating web animations.
 - [CSShake](https://github.com/elrumordelaluz/csshake) - CSS classes to shake your DOM.
 - [Whirl](https://github.com/jh3y/whirl) - CSS loading animations with minimal effort.
 - [CSS Doodle](https://github.com/css-doodle/css-doodle) - A web component for drawing patterns with CSS.
+- [Awesome UI Motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) - 100 zero-dependency CSS/HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts.
 
 ## Canvas
 
