@@ -106,6 +106,7 @@ This list contains the most useful tools and data for creating web animations.
 - [Rellax](https://github.com/dixonandmoe/rellax) - Lightweight vanilla JavaScript parallax library.
 - [ScrollOut](https://github.com/scroll-out/scroll-out) - Scroll effects for reveal, parallax, and CSS variables.
 - [Atropos](https://github.com/nolimits4web/atropos) - Touch-friendly 3D parallax hover effects.
+- [Scroll Ink](https://github.com/robertwmccarty/robertwmccarty-caelum/tree/main/scroll-ink) - Vanilla JavaScript starter for scroll-driven SVG pen-stroke reveals, with a static text fallback.
 
 ## Text
 
